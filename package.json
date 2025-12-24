@@ -1,0 +1,15 @@
+{
+  "name": "coder-webhook-notifier",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Webhook receiver that sends Pushover notifications for Coder events",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "hono": "^4.6.0",
+    "@hono/node-server": "^1.13.0"
+  }
+}
